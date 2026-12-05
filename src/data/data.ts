@@ -18,7 +18,7 @@ interface FlippedItemType {
     link: string,
     image: string
 }
-export const AllItmes: FlippedItemType[] = [
+export const AllItems: FlippedItemType[] = [
     {
         'id': 1,
         'title': 'simple',
