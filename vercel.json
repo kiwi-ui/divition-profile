@@ -9,16 +9,16 @@
       "destination": "https://jualtanah.vercel.app/:path*"
     },
     {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/dvt7/:name*",
+      "source": "/dvt7/:name",
       "destination": "https://dvt7.vercel.app/:name"
     },
     {
       "source": "/dvt8/:name*",
-      "destination": "https://dvt8.vercel.app/:name"
+      "destination": "https://dvt8.vercel.app/:name"  
     }
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    },
   ]
 }
