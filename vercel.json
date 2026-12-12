@@ -8,14 +8,15 @@
       "source": "/jualtanah/:path*",
       "destination": "https://jualtanah.vercel.app/:path*"
     },
+    
     {
-      "source": "/dvt7/:name",
-      "destination": "https://dvt7.vercel.app/:name"
+      "source": "/dvt7",
+      "destination": "https://dvt7.vercel.app/"
     },
     {
-      "source": "/dvt8/:name*",
-      "destination": "https://dvt8.vercel.app/:name"  
-    }
+      "source": "/dvt7/:path*",
+      "destination": "https://dvt7.vercel.app/:path*"
+    },
     {
       "source": "/(.*)",
       "destination": "/index.html"
