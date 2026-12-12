@@ -11,6 +11,14 @@
     {
       "source": "/(.*)",
       "destination": "/index.html"
+    },
+    {
+      "source": "/dvt7/:name*",
+      "destination": "https://dvt7.vercel.app/:name"
+    },
+    {
+      "source": "/dvt8/:name*",
+      "destination": "https://dvt8.vercel.app/:name"
     }
   ]
 }
