@@ -8,7 +8,6 @@
       "source": "/jualtanah/:path*",
       "destination": "https://jualtanah.vercel.app/:path*"
     },
-    
     {
       "source": "/dvt7",
       "destination": "https://dvt7.vercel.app/"
@@ -18,8 +17,16 @@
       "destination": "https://dvt7.vercel.app/:path*"
     },
     {
+      "source": "/dvt8",
+      "destination": "https://dvt8kekondangan.vercel.app/"
+    },
+    {
+      "source": "/dvt8/:path*",
+      "destination": "https://dvt8kekondangan.vercel.app/:path*"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
-    },
+    }
   ]
 }
